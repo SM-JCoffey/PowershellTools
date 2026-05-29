@@ -6,7 +6,7 @@
         if you'd like to look for a different event you can change the =param after instanceID variable to reflect the desired event id.
 #>
 
-$DCHostname = ""
+$DCHostname = "sm-dc03"
 
 $session= New-PSSession -ComputerName $DCHostname #creates new session on DC
 Invoke-Command -Session $session -ScriptBlock {# enters the above session and starts remote commands
